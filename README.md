@@ -13,7 +13,7 @@ equivalent to two points, or homotopy equivalent to a circle, according to the r
 origin is in the relative interior of their convex hull. It is convex exactly when no two or three nonzero projections
 of steps are positively dependent.
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check_lmw.py`: exact checks in rational arithmetic (standard library only). It compares the nerve of the cover of
   R by zero-drift polytopes with the component count and rank formula of Theorem 1.2, checks the certificates in the
   proof of Theorem 1.5 and the convexity criterion of Theorem 1.7 on seeded and random step sets, and confirms that
